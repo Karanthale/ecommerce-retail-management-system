@@ -1,0 +1,11 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Environment variables (Crucial for security!)
+.env
+backend/.env
+
+# OS generated files
+.DS_Store
